@@ -1,11 +1,11 @@
 ## hello moon 🌘
 
-I'm a music nerd and developer that wants to learn more things that can fit into my time and mind.
+I'm a music nerd and developer that is always looking for new things to learn.
 
 #### my comfort zone
 
 - linux (arch btw)
-- neovim
+- vim
 - tmux
 - hyprland
 - elixir 💧
